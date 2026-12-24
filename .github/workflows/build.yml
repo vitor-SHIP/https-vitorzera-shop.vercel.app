@@ -6,7 +6,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: bash make.sh
+      - run: bash .github/workflows/make.sh
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
